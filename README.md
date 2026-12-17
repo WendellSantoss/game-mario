@@ -1378,7 +1378,9 @@ O projeto está em desenvolvimento contínuo. O planejamento abaixo separa a bas
 
 ### Próximas entregas
 
-- [x] Animações procedurais de parado, corrida, salto, queda e dano do herói.\n- [x] Animações de patrulha para inimigos terrestres e voadores.\n- [ ] Spritesheets artísticos originais com animações quadro a quadro.
+- [x] Animações procedurais de parado, corrida, salto, queda e dano do herói. 
+- [x] Animações de patrulha para inimigos terrestres e voadores. 
+- [ ] Spritesheets artísticos originais com animações quadro a quadro.
 - [ ] Animações específicas para cada família de inimigos.
 - [ ] Chefes com padrões de ataque e comportamentos distintos.
 - [ ] Novos tipos de inimigos e obstáculos dinâmicos.
