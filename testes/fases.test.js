@@ -22,7 +22,10 @@ test("cada fase possui dimensões, cristais, checkpoint e guardião",()=>{
   assert.ok(fase.chefe>fase.checkpoint);
   assert.ok(fase.saida>fase.chefe);
   assert.ok(fase.plataformas.length>=8);
-  assert.ok(fase.inimigos.length>=5);\n  assert.ok(Array.isArray(fase.perigos));\n  assert.ok(fase.perigos.length>=3);\n  assert.ok(fase.perigos.every(x=>x>fase.spawn&&x<fase.chefe));
+  assert.ok(fase.inimigos.length>=5);
+  assert.ok(Array.isArray(fase.perigos));
+  assert.ok(fase.perigos.length>=3);
+  assert.ok(fase.perigos.every(x=>x>fase.spawn&&x<fase.chefe));
  }
 });
 test("a dificuldade cresce entre os mundos",()=>{
