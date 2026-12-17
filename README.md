@@ -1,6 +1,14 @@
 <div align="center">
 
-# ◆ REINO DOS CRISTAIS
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,45:164E63,100:13A88A&height=190&section=header&text=REINO%20DOS%20CRISTAIS&fontSize=38&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn" width="100%" alt="Banner animado Reino dos Cristais">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2800&pause=850&color=75E6C1&center=true&vCenter=true&width=850&height=55&lines=UMA+AVENTURA+ORIGINAL+DE+PLATAFORMA+2D;EXPLORE+MUNDOS+ESQUECIDOS;COLETE+CRISTAIS+LENDARIOS;ENFRENTE+OS+GUARDIOES;RESTAURE+O+EQUILIBRIO+DO+REINO" alt="Texto animado com a proposta do jogo">
+
+</div>
+
+# REINO DOS CRISTAIS
 
 ### Uma aventura original de plataforma 2D
 
@@ -14,13 +22,13 @@
   <img src="https://img.shields.io/badge/LICENÇA-MIT-2878B5?style=for-the-badge" alt="Licença MIT">
 </p>
 
-[**JOGAR LOCALMENTE**](#-instalação-e-execução) · [**FUNCIONALIDADES**](#-funcionalidades) · [**ARQUITETURA**](#-arquitetura-do-projeto) · [**ROADMAP**](#-roadmap)
+[**JOGAR LOCALMENTE**](#instalação-e-execução) · [**FUNCIONALIDADES**](#funcionalidades) · [**ARQUITETURA**](#arquitetura-do-projeto) · [**ROADMAP**](#roadmap)
 
 </div>
 
 ---
 
-## ✦ Sobre o projeto
+##  Sobre o projeto
 
 **Reino dos Cristais** é um jogo de plataforma 2D desenvolvido com JavaScript, HTML5, CSS3 e Phaser 3. O projeto foi concebido para oferecer uma experiência de aventura com exploração lateral, desafios de precisão, combate, itens colecionáveis, poderes temporários e progressão por fases.
 
@@ -42,33 +50,496 @@ Mais do que uma demonstração de movimentação em duas dimensões, o projeto r
 
 ---
 
-## 📚 Índice
 
-- [Sobre o projeto](#-sobre-o-projeto)
-- [O universo do jogo](#-o-universo-do-jogo)
-- [Funcionalidades](#-funcionalidades)
-- [Como jogar](#-como-jogar)
-- [Mecânicas e regras](#-mecânicas-e-regras)
-- [Pontuação e progressão](#-pontuação-e-progressão)
-- [Interface e experiência](#-interface-e-experiência)
-- [Tecnologias](#-tecnologias-e-ferramentas)
-- [Arquitetura do projeto](#-arquitetura-do-projeto)
-- [Instalação e execução](#-instalação-e-execução)
-- [Comandos disponíveis](#-comandos-disponíveis)
-- [Testes e qualidade](#-testes-e-qualidade)
-- [Integração contínua](#-integração-contínua)
-- [Persistência de dados](#-persistência-de-dados)
-- [Estrutura de dados das fases](#-estrutura-de-dados-das-fases)
-- [Personalização e expansão](#-personalização-e-expansão)
-- [Roadmap](#-roadmap)
-- [Diretrizes de contribuição](#-diretrizes-de-contribuição)
-- [Solução de problemas](#-solução-de-problemas)
-- [Licença](#-licença)
-- [Créditos](#-créditos)
+
+## Painel visual e animações da documentação
+
+O README utiliza elementos visuais remotos para criar uma apresentação mais dinâmica no GitHub. Esses recursos são carregados como imagens SVG hospedadas por serviços especializados; não dependem de JavaScript executado dentro da página do repositório.
+
+### Cabeçalho com transição visual
+
+O banner superior utiliza uma arte gerada dinamicamente com gradiente e animação de entrada. A imagem é decorativa e não interfere na execução do jogo.
+
+### Texto com efeito de digitação
+
+A linha animada alterna mensagens sobre a experiência de jogo. O efeito de digitação é fornecido pelo serviço Readme Typing SVG.
+
+### Limitações da plataforma GitHub
+
+O GitHub sanitiza conteúdo HTML de README e não executa scripts ou folhas de estilo arbitrárias incorporadas ao Markdown. Por isso, animações de interface feitas com JavaScript ou CSS não podem ser executadas diretamente dentro do README. A documentação utiliza SVG animado hospedado externamente, GIFs versionados no próprio repositório ou imagens estáticas otimizadas.
+
+As animações do README são independentes das animações internas do personagem. Spritesheets com ciclos de corrida, salto, dano, vitória e ataque continuam sendo uma entrega planejada para o jogo, conforme o roadmap.
 
 ---
 
-## 🌎 O universo do jogo
+## Direção de arte e identidade visual
+
+A identidade visual do Reino dos Cristais foi organizada em torno de três ideias: descoberta, energia e progressão. Cada mundo possui uma paleta própria, enquanto a interface mantém elementos recorrentes para que o jogador reconheça informações importantes.
+
+### Princípios visuais
+
+| Princípio | Aplicação |
+|:--|:--|
+| Contraste | Textos claros sobre fundos escuros para facilitar a leitura. |
+| Hierarquia | Títulos, indicadores e mensagens possuem níveis visuais diferentes. |
+| Consistência | Botões, painéis e avisos seguem padrões reutilizáveis. |
+| Identidade por mundo | Cada fase possui cores próprias para diferenciar sua atmosfera. |
+| Feedback | Coletas, dano e mudanças de estado são comunicados visualmente. |
+| Legibilidade | Informações importantes permanecem em áreas previsíveis da tela. |
+
+### Paleta de referência
+
+| Elemento | Cor | Uso |
+|:--|:--|:--|
+| Verde profundo | `#183B3B` | Ambiente da Floresta das Brumas. |
+| Azul noturno | `#193B5A` | Céu da primeira região. |
+| Violeta escuro | `#34315B` | Ambiente das Cavernas de Cristal. |
+| Azul profundo | `#171B39` | Fundo subterrâneo. |
+| Terracota | `#663B36` | Ambiente da Fortaleza Vulcânica. |
+| Vinho escuro | `#391D2D` | Céu da região vulcânica. |
+| Verde claro | `#8CEBD0` | Destaques e elementos de interface. |
+| Azul claro | `#B9D6E8` | Informações auxiliares. |
+
+As cores são referências da configuração atual. A paleta pode ser refinada conforme a criação de novos cenários, personagens e recursos gráficos.
+
+### Diretrizes para novos elementos gráficos
+
+- Evitar excesso de detalhes que prejudiquem a leitura do cenário.
+- Utilizar silhuetas reconhecíveis para diferenciar personagem, inimigos e itens.
+- Manter consistência de escala entre entidades que interagem fisicamente.
+- Diferenciar itens colecionáveis de elementos decorativos.
+- Usar cores de destaque para sinalizar estados importantes.
+- Não utilizar imagens, personagens, fontes ou sons de terceiros sem verificar suas licenças.
+
+---
+
+## Modelo de estados da partida
+
+A partida possui estados que controlam a interação do jogador com a fase. A separação desses estados evita que ações de jogo continuem sendo processadas quando uma tela de pausa ou de conclusão está ativa.
+
+| Estado | Descrição | Comportamento esperado |
+|:--|:--|:--|
+| Menu | O jogador ainda não iniciou uma fase. | Exibe opções de navegação. |
+| Em jogo | A fase está ativa. | Atualiza física, entidades, coleta e HUD. |
+| Pausado | A partida está temporariamente suspensa. | Aguarda uma ação para continuar ou sair. |
+| Vitória | Os objetivos da fase foram cumpridos. | Exibe resultado e opções de progressão. |
+| Derrota | Todas as vidas foram perdidas. | Exibe opções de reinício ou retorno ao menu. |
+
+### Transições de estado
+
+```mermaid
+stateDiagram-v2
+    [*] --> Menu
+    Menu --> EmJogo: iniciar fase
+    EmJogo --> Pausado: pressionar ESC
+    Pausado --> EmJogo: continuar
+    Pausado --> Menu: voltar ao menu
+    EmJogo --> Vitoria: concluir objetivos e alcançar portal
+    EmJogo --> Derrota: perder todas as vidas
+    Derrota --> EmJogo: tentar novamente
+    Derrota --> Menu: voltar ao menu
+    Vitoria --> EmJogo: próxima fase
+    Vitoria --> Menu: retornar
+```
+
+O diagrama descreve o fluxo funcional esperado. A implementação concreta é coordenada pelas cenas do Phaser e pelos painéis apresentados durante a partida.
+
+---
+
+## Física, movimentação e colisões
+
+A movimentação do personagem utiliza o sistema Arcade Physics do Phaser. A entidade do jogador possui velocidade horizontal, impulso vertical de salto, gravidade e um corpo físico com dimensões ajustadas para a colisão.
+
+### Parâmetros do personagem
+
+| Parâmetro | Valor configurado | Finalidade |
+|:--|--:|:--|
+| Velocidade base | 245 | Deslocamento horizontal normal. |
+| Multiplicador de corrida | 1,42 | Aumento de velocidade durante a corrida. |
+| Força de salto | 510 | Impulso vertical aplicado no salto. |
+| Vidas iniciais | 3 | Tentativas disponíveis no início da fase. |
+| Duração da invulnerabilidade normal | 1.450 ms | Janela de proteção após receber dano. |
+| Duração da proteção do escudo | 900 ms | Proteção após consumir o escudo. |
+| Duração dos poderes | 12.000 ms | Tempo de ativação das habilidades temporárias. |
+
+Os valores são parâmetros da implementação atual, não uma especificação definitiva de balanceamento.
+
+### Corrida e salto
+
+A corrida utiliza o modificador de velocidade enquanto Shift ou o controle virtual correspondente estiver pressionado. Ao soltar o comando, o personagem retorna à velocidade normal.
+
+O salto principal só é executado quando o corpo está apoiado. A habilidade de salto duplo libera um impulso adicional enquanto o personagem está no ar. Ao tocar novamente uma plataforma, a capacidade de salto é restaurada.
+
+### Invulnerabilidade
+
+Ao receber dano, o personagem recebe um intervalo temporário de proteção. Durante esse período, a entidade alterna sua opacidade para comunicar visualmente que não pode receber outro dano.
+
+### Comportamento dos inimigos
+
+Os inimigos terrestres utilizam gravidade e patrulham entre dois limites horizontais. Os inimigos voadores não utilizam gravidade e oscilam verticalmente enquanto percorrem sua faixa de movimento.
+
+---
+
+## Sistemas de combate
+
+O combate combina contato físico, saltos sobre inimigos e projéteis temporários. A implementação procura manter as regras de dano centralizadas na cena e na entidade do personagem.
+
+### Dano recebido
+
+Quando ocorre uma colisão perigosa, o personagem solicita a aplicação de dano. A entidade verifica se está invulnerável e se possui escudo ativo antes de reduzir a quantidade de vidas.
+
+### Derrota de inimigos
+
+O contato superior do personagem com um inimigo pode derrotá-lo. Contatos laterais ou inferiores podem causar dano ao jogador, respeitando a janela de invulnerabilidade.
+
+### Projéteis e guardiões
+
+O poder de fogo permite lançar projéteis temporários. Os projéteis são objetos físicos independentes, com direção de deslocamento e colisões com alvos válidos.
+
+Os guardiões possuem pontos de vida e uma barra visual que representa a quantidade restante. O combate termina quando a vida chega a zero. A derrota do guardião libera a condição correspondente para a saída da fase.
+
+### Regras para expansão do combate
+
+1. Definir claramente a origem do dano.
+2. Evitar aplicar dano repetidamente sem respeitar invulnerabilidade.
+3. Destruir ou desativar projéteis após colisões.
+4. Atualizar o HUD quando o estado de combate mudar.
+5. Garantir que o jogador possa compreender visualmente o perigo.
+6. Testar o comportamento em diferentes velocidades de jogo.
+
+---
+
+## Sistema de poderes especiais
+
+Os poderes modificam temporariamente as capacidades do personagem. O atributo `poder` identifica a habilidade ativa e `tempoPoder` controla sua duração.
+
+| Identificador | Efeito principal | Representação |
+|:--|:--|:--|
+| `normal` | Comportamento padrão. | Aparência original. |
+| `duplo` | Permite um salto extra. | Tonalidade azul clara. |
+| `fogo` | Permite disparar projéteis. | Tonalidade alaranjada. |
+| `escudo` | Absorve um impacto. | Tonalidade dourada. |
+
+### Ciclo de vida de uma habilidade
+
+1. O jogador coleta ou ativa o item correspondente.
+2. O personagem recebe o identificador da habilidade.
+3. O tempo de duração é iniciado.
+4. A aparência visual é atualizada.
+5. A cena verifica as ações permitidas pelo poder.
+6. Ao terminar o tempo, o personagem retorna ao estado normal.
+
+### Recomendações para novas habilidades
+
+- Criar identificadores consistentes e documentados.
+- Definir duração e regras de cancelamento.
+- Implementar feedback visual para ativação e expiração.
+- Evitar que poderes incompatíveis sejam aplicados simultaneamente sem uma regra explícita.
+- Adicionar cenários de teste para duração, consumo e expiração.
+
+---
+
+## Modelo de persistência e integridade dos dados
+
+O módulo `Progresso` concentra o acesso ao armazenamento local. As cenas não precisam manipular diretamente a chave do navegador; elas solicitam operações ao sistema de persistência.
+
+### Estrutura lógica do progresso
+
+```json
+{
+  "faseDesbloqueada": 1,
+  "melhorPontuacao": 0,
+  "cristaisTotais": 0,
+  "conquistas": [],
+  "volume": 0.65
+}
+```
+
+Esse exemplo representa os valores padrão da aplicação. O conteúdo real varia conforme a evolução do jogador.
+
+### Operações disponíveis
+
+| Operação | Responsabilidade |
+|:--|:--|
+| `carregar()` | Recuperar os dados armazenados ou retornar valores padrão. |
+| `salvar(dados)` | Gravar o objeto de progresso no navegador. |
+| `concluirFase(numero, pontos, cristais)` | Atualizar desbloqueio, recorde e total de cristais. |
+| `desbloquear(conquista)` | Registrar uma conquista sem duplicá-la. |
+| `apagar()` | Restaurar os valores padrão do progresso. |
+
+### Cuidados com persistência
+
+- Dados locais não devem ser tratados como registro seguro de servidor.
+- O jogador pode limpar ou editar o armazenamento do navegador.
+- A aplicação deve continuar funcional quando o armazenamento estiver indisponível.
+- Uma futura sincronização online exigirá API, autenticação e validação no servidor.
+- Alterações no formato dos dados devem considerar compatibilidade com versões anteriores.
+
+---
+
+## Estratégia de qualidade e validação
+
+A qualidade do jogo depende de mais do que uma compilação bem-sucedida. É necessário verificar regras, comportamento em execução e experiência de uso.
+
+### Níveis de verificação
+
+| Nível | Objetivo | Exemplo |
+|:--|:--|:--|
+| Testes unitários | Verificar regras isoladas. | Desbloqueio e recorde. |
+| Testes de dados | Validar configuração. | Campos obrigatórios das fases. |
+| Testes de integração | Verificar interação entre sistemas. | Coleta atualizando o HUD. |
+| Testes exploratórios | Observar a jogabilidade real. | Saltos, colisões e combate. |
+| Testes de compatibilidade | Verificar diferentes navegadores e telas. | Desktop e dispositivos móveis. |
+| Testes de regressão | Evitar que uma alteração quebre recursos existentes. | Repetir o fluxo de conclusão após mudanças. |
+
+### Matriz de testes manuais
+
+| Identificador | Cenário | Resultado esperado |
+|:--|:--|:--|
+| JG-001 | Abrir o endereço local. | O menu inicial deve ser exibido. |
+| JG-002 | Iniciar a primeira fase. | A cena de jogo deve ser carregada. |
+| JG-003 | Pressionar os comandos direcionais. | O personagem deve se deslocar. |
+| JG-004 | Executar um salto em solo. | O personagem deve subir e retornar ao solo. |
+| JG-005 | Executar salto duplo com o poder ativo. | O segundo impulso deve ser permitido. |
+| JG-006 | Coletar um cristal. | O item deve desaparecer e o HUD atualizar. |
+| JG-007 | Tocar em um checkpoint. | O ponto seguro deve ser atualizado. |
+| JG-008 | Receber dano com escudo ativo. | O escudo deve absorver o impacto. |
+| JG-009 | Receber dano sem proteção. | Uma vida deve ser perdida. |
+| JG-010 | Pausar a partida. | O painel de pausa deve aparecer. |
+| JG-011 | Retomar a partida. | A simulação deve continuar. |
+| JG-012 | Derrotar o guardião. | A barra de vida deve desaparecer. |
+| JG-013 | Tentar sair com cristais pendentes. | A conclusão deve permanecer bloqueada. |
+| JG-014 | Concluir a fase. | A próxima fase deve ser desbloqueada. |
+| JG-015 | Atualizar a página. | O progresso local deve ser recuperado. |
+| JG-016 | Silenciar o áudio. | Os efeitos sonoros devem deixar de tocar. |
+| JG-017 | Utilizar os controles por toque. | O personagem deve responder aos botões virtuais. |
+| JG-018 | Perder todas as vidas. | O painel de derrota deve ser apresentado. |
+
+A matriz é um roteiro de validação. Os cenários devem ser executados em navegador antes de serem considerados aprovados.
+
+### Critérios para considerar uma entrega pronta
+
+- O código deve ser integrado à branch de destino.
+- Os testes automatizados devem terminar sem falhas.
+- A compilação de produção deve ser concluída.
+- As alterações devem ser verificadas no navegador quando afetarem a interface ou a jogabilidade.
+- A documentação deve refletir o comportamento efetivamente entregue.
+- Problemas conhecidos devem ser registrados em uma issue.
+
+---
+
+## Desempenho e otimização
+
+O jogo é executado no navegador e utiliza o Phaser para renderização e física. A evolução do projeto deve preservar uma experiência responsiva mesmo com o aumento da quantidade de entidades e efeitos.
+
+### Boas práticas de desempenho
+
+- Evitar criar objetos continuamente dentro do ciclo de atualização.
+- Remover projéteis e efeitos temporários após o uso.
+- Reutilizar texturas quando diferentes entidades compartilham a mesma aparência.
+- Limitar a quantidade de partículas simultâneas.
+- Evitar cálculos pesados em cada quadro.
+- Preferir eventos e temporizadores para ações que não exigem atualização contínua.
+- Manter os corpos físicos com dimensões adequadas.
+- Carregar apenas recursos necessários para a cena atual quando a quantidade de assets aumentar.
+
+### Câmera e mundo
+
+Cada fase possui uma largura própria. A câmera acompanha o personagem ao longo do cenário, enquanto o HUD permanece fixo na tela por meio da configuração de fator de rolagem.
+
+### Evolução de assets
+
+Quando spritesheets forem introduzidos:
+
+- Utilizar dimensões padronizadas por personagem.
+- Separar animações por estado.
+- Evitar arquivos excessivamente grandes.
+- Preferir formatos e compressões compatíveis com navegadores modernos.
+- Documentar origem, autoria e licença de cada recurso.
+
+---
+
+## Acessibilidade e experiência de uso
+
+A acessibilidade deve ser considerada desde a concepção dos controles e das mensagens de interface.
+
+### Melhorias previstas
+
+- Permitir remapeamento de teclas.
+- Oferecer ajuste de volume e silenciamento independente.
+- Diferenciar estados por mais de uma característica visual, não apenas cor.
+- Evitar textos pequenos em painéis importantes.
+- Manter áreas de toque adequadas em telas menores.
+- Oferecer alternativa para efeitos visuais intensos.
+- Permitir reduzir tremores, flashes e transições rápidas.
+- Tornar as mensagens de erro e orientação objetivas.
+
+### Testes de usabilidade
+
+Uma avaliação futura pode observar:
+
+1. Se novos jogadores compreendem os controles.
+2. Se o objetivo de cada fase é apresentado claramente.
+3. Se os cristais restantes são fáceis de identificar.
+4. Se o jogador percebe quando recebe dano.
+5. Se os poderes especiais são compreendidos.
+6. Se a pausa e o reinício são encontrados facilmente.
+7. Se os controles por toque funcionam em telas pequenas.
+
+---
+
+## Compatibilidade e ambiente de execução
+
+O projeto utiliza APIs web modernas e deve ser executado em navegadores com suporte a JavaScript ES Modules, Canvas ou WebGL e Web Audio.
+
+| Ambiente | Observação |
+|:--|:--|
+| Chrome e Chromium | Ambiente recomendado para desenvolvimento e validação inicial. |
+| Microsoft Edge | Compatível com as APIs web utilizadas em versões atuais. |
+| Firefox | Deve ser validado para renderização, entrada e áudio. |
+| Safari | Deve ser validado especialmente em dispositivos móveis. |
+| Android | Utiliza controles virtuais e interação por toque. |
+| iOS | Deve ser validado quanto a áudio, tela e gestos. |
+
+A tabela indica ambientes-alvo, não uma certificação de testes em todos os dispositivos.
+
+---
+
+## Convenções de desenvolvimento
+
+Para manter a consistência do código, novas contribuições devem respeitar as convenções abaixo.
+
+### Idioma
+
+- Nomes de arquivos e diretórios em português.
+- Classes e métodos com nomes descritivos.
+- Mensagens visíveis ao jogador em português do Brasil.
+- Documentação técnica em português.
+- Termos técnicos conhecidos podem ser mantidos quando forem mais precisos.
+
+### Organização
+
+- Uma responsabilidade principal por módulo.
+- Dados de fase separados da lógica de execução.
+- Entidades responsáveis por seus próprios atributos.
+- Sistemas reutilizáveis fora das cenas sempre que possível.
+- Interface concentrada em componentes próprios.
+- Evitar dependências circulares entre módulos.
+
+### Manutenção
+
+- Atualizar testes ao modificar regras.
+- Atualizar o README quando uma funcionalidade mudar.
+- Registrar decisões arquiteturais relevantes.
+- Evitar alterar arquivos gerados em `dist/`.
+- Não versionar dependências instaladas em `node_modules/`.
+- Utilizar commits com mensagens que expliquem a mudança.
+
+### Exemplos de mensagens de commit
+
+```text
+feat: adiciona novo guardião ao mundo subterrâneo
+fix: corrige colisão entre personagem e plataforma
+docs: atualiza guia de controles
+test: adiciona validação dos dados das fases
+refactor: separa regras de combate da cena principal
+style: ajusta espaçamento dos painéis
+```
+
+---
+
+## Processo de publicação
+
+A publicação em hospedagem estática é uma etapa planejada. Como o projeto utiliza Vite, os arquivos de produção são gerados no diretório `dist/`.
+
+### Preparar a versão
+
+```bash
+npm install
+npm test
+npm run build
+```
+
+### Verificar a saída
+
+Após a compilação, conferir:
+
+- Se o diretório `dist/` foi criado.
+- Se o arquivo HTML principal está presente.
+- Se os módulos e recursos foram copiados.
+- Se os caminhos dos recursos funcionam no endereço de hospedagem.
+- Se o jogo abre sem erros no console.
+- Se os controles e o salvamento funcionam no ambiente publicado.
+
+### Publicação futura
+
+A automação de publicação deverá definir a hospedagem, o caminho-base do Vite, a branch ou artefato de publicação e as permissões do GitHub Actions. A existência do workflow de validação não significa que a publicação automática já esteja configurada.
+
+---
+
+## Perguntas frequentes
+
+### O jogo precisa de instalação?
+
+Para jogar a versão hospedada, não será necessário instalar dependências. Para executar o projeto localmente e desenvolver, é necessário instalar Node.js e as dependências com npm.
+
+### O jogo funciona sem internet?
+
+O código local pode ser servido pelo Vite, mas a configuração atual carrega Phaser por CDN no HTML. Portanto, a execução depende de acesso à rede para obter essa biblioteca, a menos que a estratégia de carregamento seja alterada para utilizar a dependência instalada localmente.
+
+### O progresso é salvo automaticamente?
+
+O sistema grava os dados de progresso no armazenamento local do navegador quando as operações correspondentes são executadas.
+
+### Posso continuar em outro computador?
+
+Não existe sincronização em nuvem na versão atual. O armazenamento é específico do navegador e dispositivo.
+
+### Quantas fases estão disponíveis?
+
+A configuração atual declara três fases: Floresta das Brumas, Cavernas de Cristal e Fortaleza Vulcânica.
+
+### Existem animações completas do personagem?
+
+A versão atual utiliza texturas procedurais e efeitos visuais básicos. Spritesheets com ciclos completos de animação estão planejados, mas ainda não devem ser considerados entregues.
+
+### Como reportar um problema?
+
+Abra uma issue no repositório e informe o comportamento observado, os passos para reproduzir, o navegador utilizado e, se possível, uma captura de tela ou mensagem do console.
+
+### Como sugerir uma funcionalidade?
+
+Abra uma issue descrevendo o problema que a ideia resolve, o comportamento esperado e como ela se encaixaria na experiência do jogo.
+
+---
+
+##  Índice
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [O universo do jogo](#o-universo-do-jogo)
+- [Funcionalidades](#funcionalidades)
+- [Como jogar](#como-jogar)
+- [Mecânicas e regras](#mecânicas-e-regras)
+- [Pontuação e progressão](#pontuação-e-progressão)
+- [Interface e experiência](#interface-e-experiência)
+- [Tecnologias](#tecnologias-e-ferramentas)
+- [Arquitetura do projeto](#arquitetura-do-projeto)
+- [Instalação e execução](#instalação-e-execução)
+- [Comandos disponíveis](#comandos-disponíveis)
+- [Testes e qualidade](#testes-e-qualidade)
+- [Integração contínua](#integração-contínua)
+- [Persistência de dados](#persistência-de-dados)
+- [Estrutura de dados das fases](#estrutura-de-dados-das-fases)
+- [Personalização e expansão](#personalização-e-expansão)
+- [Roadmap](#roadmap)
+- [Diretrizes de contribuição](#diretrizes-de-contribuição)
+- [Solução de problemas](#solução-de-problemas)
+- [Licença](#licença)
+- [Créditos](#créditos)
+
+---
+
+##  O universo do jogo
 
 O reino foi dividido em regiões distantes. Cada mundo apresenta uma paleta de cores, um ambiente e uma configuração de desafios. A progressão foi organizada para aumentar gradualmente a extensão das fases e a resistência dos guardiões.
 
@@ -88,21 +559,21 @@ O reino foi dividido em regiões distantes. Cada mundo apresenta uma paleta de c
       <td>Floresta das Brumas</td>
       <td>Vegetação, plataformas naturais e tons esverdeados.</td>
       <td align="center">24</td>
-      <td align="center">★☆☆</td>
+      <td align="center"></td>
     </tr>
     <tr>
       <td><strong>02 · Subterrâneo</strong></td>
       <td>Cavernas de Cristal</td>
       <td>Ambiente subterrâneo, tons violetas e caminhos elevados.</td>
       <td align="center">30</td>
-      <td align="center">★★☆</td>
+      <td align="center"></td>
     </tr>
     <tr>
       <td><strong>03 · Forja</strong></td>
       <td>Fortaleza Vulcânica</td>
       <td>Fortaleza, atmosfera quente e percurso mais extenso.</td>
       <td align="center">36</td>
-      <td align="center">★★★</td>
+      <td align="center"></td>
     </tr>
   </tbody>
 </table>
@@ -140,11 +611,11 @@ A última região representa o maior desafio da versão atual. O percurso é mai
 
 ---
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 O jogo reúne sistemas que trabalham em conjunto para compor o ciclo de exploração, combate e progressão.
 
-### 🎮 Personagem e movimentação
+###  Personagem e movimentação
 
 - Movimentação horizontal para a esquerda e para a direita.
 - Controle de velocidade com aceleração e desaceleração.
@@ -156,7 +627,7 @@ O jogo reúne sistemas que trabalham em conjunto para compor o ciclo de explora�
 - Animação de invulnerabilidade visual após receber dano.
 - Retorno ao ponto inicial ou ao checkpoint após perder uma vida.
 
-### 💎 Sistema de cristais
+###  Sistema de cristais
 
 - Cristais distribuídos ao longo dos percursos.
 - Coleta por colisão com o personagem.
@@ -165,7 +636,7 @@ O jogo reúne sistemas que trabalham em conjunto para compor o ciclo de explora�
 - Mensagem especial ao encontrar todos os cristais da fase.
 - Portal bloqueado enquanto houver cristais pendentes.
 
-### 👾 Inimigos
+###  Inimigos
 
 A implementação atual possui duas categorias principais:
 
@@ -176,7 +647,7 @@ A implementação atual possui duas categorias principais:
 
 O jogador pode derrotar inimigos ao aterrissar sobre eles. O contato lateral ou por baixo pode provocar dano.
 
-### 👑 Guardiões
+###  Guardiões
 
 Cada mundo possui um guardião que protege a conclusão da fase.
 
@@ -187,7 +658,7 @@ Cada mundo possui um guardião que protege a conclusão da fase.
 - Dano adicional por projéteis quando o poder de fogo está ativo.
 - Portal de saída condicionado à derrota do guardião.
 
-### ✨ Poderes especiais
+###  Poderes especiais
 
 | Poder | Efeito | Como utilizar |
 |:--|:--|:--|
@@ -197,7 +668,7 @@ Cada mundo possui um guardião que protege a conclusão da fase.
 
 Os poderes são temporários e possuem indicação visual por meio da alteração de cor do personagem. O HUD também informa a habilidade ativa.
 
-### 🚩 Checkpoints
+###  Checkpoints
 
 - Ponto de controle posicionado no percurso de cada mundo.
 - Ativação por contato com o personagem.
@@ -205,7 +676,7 @@ Os poderes são temporários e possuem indicação visual por meio da alteraçã
 - Bônus de pontuação ao ativar.
 - Atualização do ponto seguro utilizado após perder uma vida.
 
-### ❤️ Vidas e condições de derrota
+###  Vidas e condições de derrota
 
 - Três vidas iniciais por tentativa.
 - Dano por colisão com inimigos ou guardiões.
@@ -215,7 +686,7 @@ Os poderes são temporários e possuem indicação visual por meio da alteraçã
 - Painel de fim de jogo quando todas as vidas são perdidas.
 - Opção para tentar novamente ou voltar ao menu.
 
-### 🏆 Progressão
+###  Progressão
 
 - Menu inicial com acesso à aventura.
 - Seleção de fases.
@@ -225,7 +696,7 @@ Os poderes são temporários e possuem indicação visual por meio da alteraçã
 - Registro acumulado de cristais coletados.
 - Salvamento local no navegador.
 
-### 🔊 Áudio
+###  Áudio
 
 Os efeitos sonoros são sintetizados durante a execução por meio da API Web Audio. O projeto não depende de arquivos musicais externos para os efeitos implementados.
 
@@ -236,7 +707,7 @@ Os efeitos sonoros são sintetizados durante a execução por meio da API Web Au
 - Sequência sonora de vitória.
 - Alternância entre áudio ativado e silenciado.
 
-### 📱 Controles por toque
+###  Controles por toque
 
 A cena de jogo inclui botões virtuais para dispositivos com tela sensível ao toque:
 
@@ -249,7 +720,7 @@ O disparo do poder de fogo permanece associado à tecla **X** nesta versão.
 
 ---
 
-## 🕹️ Como jogar
+##  Como jogar
 
 ### Objetivo principal
 
@@ -288,7 +759,7 @@ O portal não conclui a fase se ainda houver cristais pendentes ou se o guardiã
 
 ---
 
-## ⚙️ Mecânicas e regras
+##  Mecânicas e regras
 
 ### Ciclo principal de jogo
 
@@ -340,7 +811,7 @@ Ao concluir, o sistema registra a pontuação, atualiza o desbloqueio e apresent
 
 ---
 
-## 📊 Pontuação e progressão
+##  Pontuação e progressão
 
 A pontuação é utilizada como indicador de desempenho durante a partida.
 
@@ -367,7 +838,7 @@ O painel de informações exibe:
 
 ---
 
-## 🎨 Interface e experiência
+##  Interface e experiência
 
 A interface foi construída para manter as informações essenciais visíveis sem competir excessivamente com a área de jogo.
 
@@ -404,7 +875,7 @@ A página utiliza CSS responsivo e o sistema de escala do Phaser para adaptar a 
 
 ---
 
-## 🧰 Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 O projeto utiliza tecnologias web e uma biblioteca dedicada ao desenvolvimento de jogos 2D.
 
@@ -442,7 +913,7 @@ O Vite fornece um ambiente de desenvolvimento rápido e uma etapa de compilaçã
 
 ---
 
-## 🏗️ Arquitetura do projeto
+##  Arquitetura do projeto
 
 A organização do código procura separar as responsabilidades e permitir que novas funcionalidades sejam adicionadas sem concentrar toda a implementação em uma única cena.
 
@@ -596,7 +1067,7 @@ Gerencia a leitura, atualização e gravação dos dados de progresso no armazen
 
 ---
 
-## 💻 Instalação e execução
+##  Instalação e execução
 
 ### Pré-requisitos
 
@@ -656,7 +1127,7 @@ npm run iniciar
 
 ---
 
-## 📦 Comandos disponíveis
+##  Comandos disponíveis
 
 Os comandos são definidos no arquivo `package.json`.
 
@@ -688,7 +1159,7 @@ O Vite informará o endereço local para acessar a versão compilada.
 
 ---
 
-## 🧪 Testes e qualidade
+##  Testes e qualidade
 
 O projeto possui testes automatizados para verificar regras fundamentais dos dados de fases e do sistema de progressão.
 
@@ -718,7 +1189,7 @@ Os testes estão em `testes/fases.test.js` e utilizam o executor nativo `node:te
 
 ---
 
-## 🔄 Integração contínua
+##  Integração contínua
 
 O repositório possui um fluxo de integração contínua configurado em:
 
@@ -747,7 +1218,7 @@ O objetivo desse fluxo é identificar problemas de teste ou compilação antes q
 
 ---
 
-## 💾 Persistência de dados
+##  Persistência de dados
 
 O sistema `Progresso` utiliza o `localStorage` do navegador para armazenar informações entre sessões.
 
@@ -777,7 +1248,7 @@ reino-cristais-progresso-v1
 
 ---
 
-## 🗺️ Estrutura de dados das fases
+##  Estrutura de dados das fases
 
 As fases são declaradas em `src/jogo/dados/fases.js`. Essa separação permite ajustar o desenho dos percursos sem reescrever a lógica central da cena.
 
@@ -840,7 +1311,7 @@ As fases são declaradas em `src/jogo/dados/fases.js`. Essa separação permite 
 
 ---
 
-## 🧩 Personalização e expansão
+##  Personalização e expansão
 
 A arquitetura permite evoluir o jogo em diferentes frentes.
 
@@ -875,7 +1346,7 @@ Uma evolução futura pode substituir ou complementar essas texturas por sprites
 
 ---
 
-## 🛣️ Roadmap
+##  Roadmap
 
 O projeto está em desenvolvimento contínuo. O planejamento abaixo separa a base já implementada das próximas entregas.
 
@@ -925,7 +1396,7 @@ O roadmap é um plano de evolução; itens ainda não marcados como concluídos 
 
 ---
 
-## 🤝 Diretrizes de contribuição
+##  Diretrizes de contribuição
 
 Contribuições são bem-vindas. Antes de propor mudanças, consulte o arquivo [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -951,7 +1422,7 @@ Contribuições são bem-vindas. Antes de propor mudanças, consulte o arquivo [
 
 ---
 
-## 🛠️ Solução de problemas
+##  Solução de problemas
 
 ### O comando `npm` não é reconhecido
 
@@ -1003,7 +1474,7 @@ Consulte também a aba [GitHub Actions](https://github.com/WendellSantoss/game-m
 
 ---
 
-## 🔐 Segurança e direitos autorais
+##  Segurança e direitos autorais
 
 O projeto busca manter uma identidade visual e sonora original.
 
@@ -1017,7 +1488,7 @@ Caso sejam adicionados recursos externos, suas licenças e condições de uso de
 
 ---
 
-## 📄 Licença
+##  Licença
 
 Este projeto é distribuído sob a licença **MIT**.
 
@@ -1025,7 +1496,7 @@ Você pode consultar as condições de uso, cópia, modificação e distribuiç�
 
 ---
 
-## 📌 Informações do repositório
+##  Informações do repositório
 
 | Item | Informação |
 |:--|:--|
@@ -1061,6 +1532,6 @@ Você pode consultar as condições de uso, cópia, modificação e distribuiç�
 
 *Reino dos Cristais — uma aventura construída com código, criatividade e dedicação.*
 
-[**VOLTAR AO TOPO ↑**](#-reino-dos-cristais)
+[**VOLTAR AO TOPO ↑**](#reino-dos-cristais)
 
 </div>
