@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Aventura 2D de plataforma: explore, pule obstáculos e colete cristais.">
+  <title>Reino dos Cristais — Aventura de Plataforma</title>
+  <link rel="stylesheet" href="src/estilos/principal.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+</head>
+<body>
+  <main class="pagina">
+    <header class="cabecalho">
+      <div><span class="marca">◆ AVENTURA 2D</span><h1>Reino dos Cristais</h1><p>Uma jornada de plataforma começa aqui.</p></div>
+      <a class="link-repo" href="https://github.com/WendellSantoss/game-mario" target="_blank" rel="noreferrer">Código-fonte ↗</a>
+    </header>
+    <section class="painel-jogo" aria-label="Área do jogo">
+      <div id="jogo" role="application" aria-label="Jogo de plataforma. Use as setas ou A e D para mover e espaço para pular."></div>
+      <div class="controles">
+        <span><kbd>←</kbd> <kbd>→</kbd> ou <kbd>A</kbd> <kbd>D</kbd> mover</span>
+        <span><kbd>ESPAÇO</kbd> pular</span>
+        <span><kbd>R</kbd> reiniciar</span>
+      </div>
+    </section>
+    <footer>Feito com HTML5, CSS3, JavaScript e Phaser 3. Recursos visuais desenhados em tempo de execução.</footer>
+  </main>
+  <script type="module" src="src/jogo/inicializacao.js"></script>
+</body>
+</html>
