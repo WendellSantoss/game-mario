@@ -68,7 +68,7 @@ A linha animada alterna mensagens sobre a experiência de jogo. O efeito de digi
 
 O GitHub sanitiza conteúdo HTML de README e não executa scripts ou folhas de estilo arbitrárias incorporadas ao Markdown. Por isso, animações de interface feitas com JavaScript ou CSS não podem ser executadas diretamente dentro do README. A documentação utiliza SVG animado hospedado externamente, GIFs versionados no próprio repositório ou imagens estáticas otimizadas.
 
-As animações do README são independentes das animações internas do personagem. Spritesheets com ciclos de corrida, salto, dano, vitória e ataque continuam sendo uma entrega planejada para o jogo, conforme o roadmap.
+As animações do README são independentes das animações internas. O jogo agora possui ciclos procedurais de parado, corrida, salto, queda e dano para o herói, além de animações de patrulha para inimigos terrestres e voadores. Esses quadros são gerados localmente pelo Phaser, sem depender de spritesheets externos.
 
 ---
 
@@ -349,7 +349,7 @@ Cada fase possui uma largura própria. A câmera acompanha o personagem ao longo
 
 ### Evolução de assets
 
-Quando spritesheets forem introduzidos:
+Para futuras expansões dos recursos gráficos:
 
 - Utilizar dimensões padronizadas por personagem.
 - Separar animações por estado.
@@ -501,7 +501,7 @@ A configuração atual declara três fases: Floresta das Brumas, Cavernas de Cri
 
 ### Existem animações completas do personagem?
 
-A versão atual utiliza texturas procedurais e efeitos visuais básicos. Spritesheets com ciclos completos de animação estão planejados, mas ainda não devem ser considerados entregues.
+A versão atual gera quadros procedurais e animações por estado para o herói e para os inimigos. Animações artísticas em spritesheets desenhados quadro a quadro ainda podem substituir ou complementar essa implementação.
 
 ### Como reportar um problema?
 
@@ -1378,7 +1378,7 @@ O projeto está em desenvolvimento contínuo. O planejamento abaixo separa a bas
 
 ### Próximas entregas
 
-- [ ] Spritesheets originais com animações de idle, corrida, salto, dano e vitória.
+- [x] Animações procedurais de parado, corrida, salto, queda e dano do herói.\n- [x] Animações de patrulha para inimigos terrestres e voadores.\n- [ ] Spritesheets artísticos originais com animações quadro a quadro.
 - [ ] Animações específicas para cada família de inimigos.
 - [ ] Chefes com padrões de ataque e comportamentos distintos.
 - [ ] Novos tipos de inimigos e obstáculos dinâmicos.
