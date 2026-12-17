@@ -14,6 +14,12 @@ test("o jogo disponibiliza três fases em mundos distintos",()=>{
  assert.equal(FASES.length,9);
  assert.equal(new Set(FASES.map(f=>f.mundo)).size,3);
 });
+test("cada mundo possui três etapas consecutivas",()=>{
+ for(let i=0;i<3;i++){
+  assert.equal(FASES.slice(i*3,i*3+3).length,3);
+  assert.equal(new Set(FASES.slice(i*3,i*3+3).map(f=>f.mundo)).size,1);
+ }
+});
 test("cada fase possui dimensões, cristais, checkpoint e guardião",()=>{
  for(const fase of FASES){
   assert.ok(fase.largura>=3000);
@@ -48,6 +54,11 @@ test("a melhor pontuação nunca é reduzida",()=>{
  const salvo=Progresso.concluirFase(2,4000,30);
  assert.equal(salvo.melhorPontuacao,12500);
  assert.equal(salvo.faseDesbloqueada,3);
+});
+test("a última etapa mantém o limite de desbloqueio da campanha",()=>{
+ Progresso.apagar();
+ const salvo=Progresso.concluirFase(9,50000,42);
+ assert.equal(salvo.faseDesbloqueada,9);
 });
 test("conquistas não são duplicadas",()=>{
  Progresso.desbloquear("primeira-fase");
