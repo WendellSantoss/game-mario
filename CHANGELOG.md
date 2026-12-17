@@ -1,5 +1,12 @@
 # Histórico de alterações
 
+## 1.2.0 — Campanha ampliada e conquistas
+- Expansão para nove etapas distribuídas em três mundos, com aumento progressivo de extensão e dificuldade.
+- Reorganização da seleção de etapas em uma grade de três por três.
+- Atualização do desbloqueio de progresso para a campanha completa.
+- Adição de galeria de conquistas no menu.
+- Registro de conquistas por primeira coleta, coleção completa, derrota de guardião e conclusão de etapa.
+
 ## 1.1.0 — Animações, armadilhas e controles móveis
 - Adicionados ciclos procedurais de animação para o herói: parado, corrida, salto, queda e dano.
 - Adicionadas animações de patrulha para inimigos terrestres e voadores.
