@@ -2,6 +2,7 @@
   "name": "reino-dos-cristais",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Jogo original de plataforma 2D desenvolvido com Phaser 3.",
   "scripts": {
     "iniciar": "vite --host 0.0.0.0",
