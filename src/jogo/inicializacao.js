@@ -10,6 +10,7 @@ function carregarTexturas(cena){
  gerarTextura(cena,"inimigo",g=>{g.fillStyle(0xe8795d,1);g.fillRoundedRect(1,4,34,27,12);g.fillStyle(0xffffff,1);g.fillCircle(11,14,5);g.fillCircle(25,14,5);g.fillStyle(0x17243a,1);g.fillCircle(12,15,2);g.fillCircle(24,15,2);g.fillStyle(0x6f3545,1);g.fillRect(11,25,14,3);},36,34);
  gerarTextura(cena,"inimigo-voador",g=>{g.fillStyle(0x9c75d8,1);g.fillEllipse(20,19,31,22);g.fillStyle(0xe8ddff,1);g.fillEllipse(5,10,15,10);g.fillEllipse(35,10,15,10);g.fillStyle(0xffffff,1);g.fillCircle(15,17,4);g.fillCircle(25,17,4);g.fillStyle(0x25203d,1);g.fillCircle(16,17,2);g.fillCircle(24,17,2);},40,32);
  gerarTextura(cena,"poder",g=>{g.fillStyle(0xffd166,1);g.fillCircle(18,18,16);g.lineStyle(3,0xffffff,1);g.strokeCircle(18,18,14);g.fillStyle(0x25364a,1);g.fillPoints([{x:18,y:5},{x:22,y:15},{x:31,y:18},{x:22,y:21},{x:18,y:31},{x:14,y:21},{x:5,y:18},{x:14,y:15}],true);},36,36);
+ gerarTextura(cena,"bola-fogo",g=>{g.fillStyle(0xff713d,1);g.fillCircle(12,12,11);g.fillStyle(0xffe18b,1);g.fillCircle(12,12,6);g.fillStyle(0xffffff,.8);g.fillCircle(10,9,2);},24,24);
 }
 const jogo=new Phaser.Game({
  type:Phaser.AUTO,parent:"jogo",width:CFG.largura,height:CFG.altura,
