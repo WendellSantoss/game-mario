@@ -8,7 +8,7 @@ on:
 
 jobs:
   compilacao:
-    name: Verificar compilacao
+    name: Testes e compilacao
     runs-on: ubuntu-latest
     steps:
       - name: Baixar codigo
@@ -19,5 +19,7 @@ jobs:
           node-version: 20
       - name: Instalar dependencias
         run: npm install
+      - name: Executar testes automatizados
+        run: npm test
       - name: Gerar versao de producao
         run: npm run build
