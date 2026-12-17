@@ -1375,6 +1375,7 @@ O projeto está em desenvolvimento contínuo. O planejamento abaixo separa a bas
 - [x] Painéis de pausa, vitória e derrota.
 - [x] Controles virtuais de movimento.
 - [x] Efeitos sonoros procedurais.
+- [x] Trilha ambiente procedural específica para cada mundo.
 - [x] Persistência local de progresso.
 - [x] Documentação técnica.
 - [x] Testes automatizados de dados e progressão.
@@ -1390,7 +1391,7 @@ O projeto está em desenvolvimento contínuo. O planejamento abaixo separa a bas
 - [ ] Novos tipos de inimigos e obstáculos dinâmicos.
 - [ ] Áreas secretas e caminhos alternativos.
 - [ ] Fases bônus e desafios opcionais.
-- [ ] Sistema de conquistas com tela própria.
+- [x] Galeria de conquistas com registros de coleta, guardiões e conclusão das etapas.
 - [ ] Opções de acessibilidade e remapeamento de controles.
 - [ ] Configurações de áudio e volume.
 - [ ] Testes de interação automatizados no navegador.
