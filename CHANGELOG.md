@@ -1,5 +1,16 @@
 # Histórico de alterações
 
+## 1.1.0 — Animações, armadilhas e controles móveis
+- Adicionados ciclos procedurais de animação para o herói: parado, corrida, salto, queda e dano.
+- Adicionadas animações de patrulha para inimigos terrestres e voadores.
+- Distribuídas armadilhas com colisão e dano nos três mundos.
+- Adicionados elementos de cenário em camadas e pontos de luz animados.
+- Adicionada pulsação visual ao portal de saída.
+- Adicionado botão de disparo por toque, condicionado ao poder de fogo.
+- Adicionado botão de pausa para dispositivos com tela sensível ao toque.
+- Melhoradas a responsividade e a navegação por teclado.
+- Ampliados os testes de validação dos dados das fases.
+
 ## 1.0.0 — Expansão da aventura
 - Criação do menu e seleção de fases.
 - Inclusão de três mundos progressivos.
