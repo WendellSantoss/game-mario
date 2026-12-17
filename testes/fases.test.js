@@ -11,7 +11,7 @@ globalThis.localStorage={
 };
 
 test("o jogo disponibiliza três fases em mundos distintos",()=>{
- assert.equal(FASES.length,3);
+ assert.equal(FASES.length,9);
  assert.equal(new Set(FASES.map(f=>f.mundo)).size,3);
 });
 test("cada fase possui dimensões, cristais, checkpoint e guardião",()=>{
@@ -29,13 +29,13 @@ test("cada fase possui dimensões, cristais, checkpoint e guardião",()=>{
  }
 });
 test("a dificuldade cresce entre os mundos",()=>{
- assert.deepEqual(FASES.map(f=>f.dificuldade),[1,2,3]);
+ assert.deepEqual(FASES.map(f=>f.dificuldade),[1,2,3,4,5,6,7,8,9]);
  assert.ok(FASES[0].largura<FASES[1].largura);
  assert.ok(FASES[1].largura<FASES[2].largura);
 });
 test("obterFase limita índices fora do intervalo",()=>{
  assert.equal(obterFase(-10).id,1);
- assert.equal(obterFase(99).id,3);
+ assert.equal(obterFase(99).id,9);
 });
 test("o progresso desbloqueia a fase seguinte",()=>{
  Progresso.apagar();
