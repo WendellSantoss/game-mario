@@ -722,7 +722,7 @@ Os testes estão em `testes/fases.test.js` e utilizam o executor nativo `node:te
 
 O repositório possui um fluxo de integração contínua configurado em:
 
-` .github/workflows/validacao.yml `
+`.github/workflows/validacao.yml`
 
 O workflow é acionado em:
 
