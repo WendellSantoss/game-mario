@@ -497,7 +497,7 @@ Não existe sincronização em nuvem na versão atual. O armazenamento é espec�
 
 ### Quantas fases estão disponíveis?
 
-A configuração atual declara três fases: Floresta das Brumas, Cavernas de Cristal e Fortaleza Vulcânica.
+A campanha possui nove etapas distribuídas em três mundos: Floresta das Brumas, Cavernas de Cristal e Fortaleza Vulcânica. Cada mundo contém três etapas progressivas.
 
 ### Existem animações completas do personagem?
 
@@ -1024,7 +1024,7 @@ Mantém a cena anterior do projeto. A inicialização atual utiliza as cenas de 
 
 **`dados/fases.js`**
 
-Armazena a configuração declarativa das três fases, incluindo:
+Armazena a configuração declarativa das nove etapas, agrupadas em três mundos, incluindo:
 
 - Identificador.
 - Nome e mundo.
@@ -1173,7 +1173,7 @@ npm test
 
 | Teste | O que verifica |
 |:--|:--|
-| Quantidade de fases | Confirma a existência dos três mundos configurados. |
+| Quantidade de fases | Confirma as nove etapas distribuídas pelos três mundos. |
 | Estrutura das fases | Verifica dimensões, cristais, checkpoint, guardião, saída, plataformas e inimigos. |
 | Progressão de dificuldade | Confere a ordem crescente dos níveis configurados. |
 | Limites de seleção | Verifica o comportamento de obtenção de fase para índices fora do intervalo. |
@@ -1305,7 +1305,7 @@ As fases são declaradas em `src/jogo/dados/fases.js`. Essa separação permite 
 4. Configure largura, posição inicial e portal.
 5. Defina cristais, plataformas e inimigos.
 6. Informe as posições do checkpoint e guardião.
-7. Atualize os limites de progressão e a interface caso a campanha passe a ter mais de três fases.
+7. Atualize os limites de progressão e a interface caso a campanha passe a ter mais de nove etapas.
 8. Atualize os testes automatizados e a documentação.
 9. Execute `npm test` e `npm run build`.
 
