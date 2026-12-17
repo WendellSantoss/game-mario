@@ -6,13 +6,14 @@ Jogo de plataforma 2D em pixel art, feito com JavaScript, HTML5, CSS3 e Phaser 3
 
 - Navegador moderno com suporte a JavaScript ES modules, Canvas e Web Audio.
 - Node.js 18 ou superior para executar os testes.
-- Conexão com a internet para carregar Phaser 3.80.1 pelo jsDelivr.
+- npm para instalar o Phaser 3.80.1 localmente.
 
 ## Instalação e execução
 
-Não é necessário instalar dependências para jogar. Sirva a pasta do projeto por HTTP (abrir `index.html` diretamente não funciona com o carregamento de módulos):
+Instale as dependências e sirva a pasta do projeto por HTTP (abrir `index.html` diretamente não funciona com o carregamento de módulos):
 
 ```sh
+npm ci
 python3 -m http.server 8000
 ```
 

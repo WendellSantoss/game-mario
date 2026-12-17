@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { GameState } from "../src/systems/GameState.js";
+import { ScoreSystem, SCORE_VALUES } from "../src/systems/ScoreSystem.js";
 import { LEVELS } from "../src/data/levels.js";
 
 test("a nova partida começa com pontuação, vidas e checkpoint iniciais", () => {
@@ -24,6 +25,17 @@ test("pontuações, vidas e checkpoints mantêm seus invariantes", () => {
   assert.equal(state.lives, 0);
   state.loseLife();
   assert.equal(state.lives, 0);
+});
+
+test("o sistema de pontuação separa os valores de moedas e inimigos", () => {
+  const state = new GameState();
+  const updates = [];
+  const score = new ScoreSystem(state, (value) => updates.push(value));
+  score.collectCoin();
+  score.defeatEnemy();
+  assert.deepEqual(SCORE_VALUES, { coin: 100, enemy: 200 });
+  assert.equal(state.score, 300);
+  assert.deepEqual(updates, [100, 300]);
 });
 
 test("completa fases até vencer e reinicia o checkpoint entre fases", () => {
