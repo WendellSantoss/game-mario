@@ -1,6 +1,6 @@
 # Histórico de alterações
 
-## 1.2.0 — Campanha ampliada e conquistas
+## 1.3.0 — Trilha ambiente e validação ampliada\n- Adicionada trilha musical procedural específica para cada mundo.\n- Música pausada automaticamente ao abrir o painel de pausa.\n- Melhorada a retomada do contexto de áudio após interação do jogador.\n- Ampliados os testes de agrupamento e desbloqueio das nove etapas.\n\n## 1.2.0 — Campanha ampliada e conquistas
 - Expansão para nove etapas distribuídas em três mundos, com aumento progressivo de extensão e dificuldade.
 - Reorganização da seleção de etapas em uma grade de três por três.
 - Atualização do desbloqueio de progresso para a campanha completa.
