@@ -487,7 +487,7 @@ Para jogar a versão hospedada, não será necessário instalar dependências. P
 
 O código local pode ser servido pelo Vite, mas a configuração atual carrega Phaser por CDN no HTML. Portanto, a execução depende de acesso à rede para obter essa biblioteca, a menos que a estratégia de carregamento seja alterada para utilizar a dependência instalada localmente.
 
-### O progresso é salvo automaticamente?
+### Existe música de fundo?\n\nSim. Cada mundo possui uma sequência musical ambiente sintetizada em tempo de execução, além dos efeitos de coleta, salto, dano e vitória. O áudio depende da ativação permitida pelo navegador após a primeira interação do jogador.\n\n### O progresso é salvo automaticamente?
 
 O sistema grava os dados de progresso no armazenamento local do navegador quando as operações correspondentes são executadas.
 
